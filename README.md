@@ -21,10 +21,15 @@ Measure the height of a room, a building or a hike with air pressure. This proje
 - [SparkFun Micro OLED Breakout (Qwiic)](https://www.sparkfun.com/sparkfun-micro-oled-breakout-qwiic-lcd-22495.html) (LCD-22495)
 - [SparkFun Qwiic Button - Red LED](https://www.sparkfun.com/sparkfun-qwiic-button-red-led.html) (BOB-15932)
 - Three Qwiic cables and a micro-USB data cable
+- 3D-printed case (see [3D model](#3d-model))
 
 Connect them in this order: Qwiic Micro, OLED, button, BMP581. Keep the default addresses: 0x3D for the OLED, 0x6F for the button and 0x47 for the BMP581.
 
 To run from a single-cell LiPo battery, solder a 2-pin JST connector to the pads on the underside of the Qwiic Micro. Check the polarity before you plug in the battery.
+
+## 3D model
+
+The CAD files for the case are in [`measuring-tape-cad`](measuring-tape-cad). Print the parts, then fit the boards inside before you load a program.
 
 ## Load a program
 
@@ -137,3 +142,14 @@ Each height comes from the ratio of two pressures and the air temperature:
 ![A second floor reading shows how far the pressure drifted](images/drift-cancel.png)
 
 The room program takes a floor reading before and after each reading at the top. It uses the two to estimate the floor pressure at the moment you were at the top.
+
+## License
+This project is _**open source**_! 
+
+Various bits of the code have different licenses applied. Anything SparkFun wrote is beerware; if you see me (or any other SparkFun employee) at the local, and you've found our code helpful, please buy us a round!
+
+Please use, reuse, and modify these files as you see fit. Please maintain attribution to SparkFun Electronics and release anything derivative under the same license.
+
+Distributed as-is; no warranty is given.
+
+\- Your friends at SparkFun.
