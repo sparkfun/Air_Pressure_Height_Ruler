@@ -12,7 +12,7 @@ Measure the height of a room, a building or a hike with air pressure. This proje
 | --- | --- | --- |
 | `room_height` | Rooms and buildings | You read the floor, the top, and the floor again. The second floor reading cancels steady changes in air pressure. |
 | `circuitpython` | Rooms and buildings | Measures the same way as `room_height`, but runs in CircuitPython. |
-| `hike_height_bmp581` | Hikes | You save a reading at the bottom and another at the top. The board sleeps in between and keeps the readings when the power is off. |
+| `hike_height` | Hikes | You save a reading at the bottom and another at the top. The board sleeps in between and keeps the readings when the power is off. |
 
 ## Hardware
 
@@ -126,7 +126,7 @@ The settings are near the top of each sketch:
 | `SCALE` | `room_height` | Corrects answers that are always off by the same percentage |
 | `READ_SECONDS` | `room_height` | Sets how long each reading takes |
 | `USE_SENSOR_TEMP`, `AIR_F` | both | Uses the sensor's temperature, or one you enter |
-| `AWAKE_MS` | `hike_height_bmp581` | Sets how long the screen stays on before the board sleeps |
+| `AWAKE_MS` | `hike_height` | Sets how long the screen stays on before the board sleeps |
 
 ## How it works
 
