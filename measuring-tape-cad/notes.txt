@@ -1,0 +1,4 @@
+Sizes here may be rounded. The STEP files have the exact nominal sizes.
+
+From the build steps for the whole design
+  Measure the switch and battery: Switch: from the board's face to the top of its button. The case expects 6.5 mm. Battery: the case expects 51 × 34 × 7.8 mm, and takes the maker's largest, 52 × 34.5 × 8.1 mm. If either differs, change the design before you print. Don't use a dented or puffy battery.
